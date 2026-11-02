@@ -1,3 +1,7 @@
+![The Clock screen with the TAI scale selected](images/time-scales.png)
+
+*The clock card on the Clock screen with the **TAI** scale selected: the label under the time shows "TAI (+37s)". The buttons below switch the same instant between Local, UTC, TAI and GPS.*
+
 The Clock screen can show the same instant on four scales:
 
 | Scale | What it is | Offset from UTC |
