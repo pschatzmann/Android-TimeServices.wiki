@@ -1,7 +1,7 @@
 **[Home](Home)**
 
+- [User manual](User-Manual)
 - [Features](Features)
-- [Time scales on the Clock screen](Time-Scales)
 - [Important limits](Important-Limits)
 - [Build and install](Build-and-Install)
 - [Translations](Translations)
